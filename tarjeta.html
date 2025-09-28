@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Tarjeta Digital</title>
+
+  <!-- Librería de iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      background-attachment: fixed;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      width: 90%;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      backdrop-filter: blur(8px);
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 15px;
+    }
+
+    .card h1 {
+      font-size: 1.8em;
+      margin: 10px 0;
+    }
+
+    .card p {
+      font-size: 1em;
+      margin: 5px 0 20px 0;
+      opacity: 0.9;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      font-size: 1.5em;
+      color: #fff;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.15);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Colores personalizados */
+    .whatsapp { background: #25D366; }
+    .instagram { background: #E4405F; }
+    .linkedin { background: #0077b5; }
+    .tiktok { background: #010101; }
+    .correo { background: #ff5722; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="angel.jpg" alt="Foto de perfil">
+    <h1>Angel Muñoz</h1>
+    <p>📍 Monterrey, NL</p>
+    
+    <div class="buttons">
+      <a class="btn whatsapp" href="https://wa.me/528145174939" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a class="btn instagram" href="https://www.instagram.com/trevino_.09?igsh=MXBvZ25vMzkwNHEyMg==" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a class="btn linkedin" href="https://linkedin.com/in/tuusuario" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a class="btn tiktok" href="https://tiktok.com/@robobytes" target="_blank">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a class="btn correo" href="robobytes4@gmail.com">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
